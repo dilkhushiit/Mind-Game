@@ -7,7 +7,7 @@
 
 using namespace std;
 
-//in this version bot also pl
+//in this version bot also play
 
 class Player {
 private:
@@ -181,3 +181,4 @@ int main() {
     g.playGame();
     return 0;
 }
+// this is new feature
